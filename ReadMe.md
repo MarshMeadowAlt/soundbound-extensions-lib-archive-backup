@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/soundbound-extensions-lib-archive](https://github.com/MarshMeadow/soundbound-extensions-lib-archive)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Soundbound Extension Lib for sources.
 
 ---
